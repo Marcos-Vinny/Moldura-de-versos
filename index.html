@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moldura de Poemas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Dancing+Script:wght@500;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Special+Elite&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Moldura de Poemas</h1>
+<div class="top">
+<form id="f">
+<label>Título<input id="titulo" value="Poema de exemplo"></label>
+<label>Seu poema<textarea id="poema">A tarde pousa devagar
+sobre o telhado e o quintal,
+e cada folha, ao balançar,
+escreve um verso no varal.
+
+(apague e digite o seu)</textarea></label>
+<label>Assinatura<input id="autor" placeholder="Seu nome"></label>
+<div class="row">
+<label>Letra<select id="fonte"><option value="Cormorant Garamond">Clássica</option><option value="Dancing Script">Manuscrita</option><option value="Lora">Livro</option><option value="Special Elite">Máquina de escrever</option></select></label>
+<label>Formato<select id="formato"><option value="1350">Retrato (feed)</option><option value="1080">Quadrado</option><option value="1920">Stories / Status</option></select></label>
+</div>
+</form>
+<div class="prev">
+<canvas id="big" width="1080" height="1350" aria-label="Prévia do poema com a arte"></canvas>
+<div class="acoes"><button id="fav" class="alt" type="button" aria-pressed="false" disabled>♡ Favoritar</button><button id="baixar" type="button">Baixar imagem</button></div>
+<p id="msg" role="status"></p>
+</div>
+</div>
+<section aria-labelledby="hq">
+<div class="gh"><h2 id="hq">Que arte você quer?</h2></div>
+<div id="chips"></div>
+<form id="busca"><input id="q" aria-label="Descreva a arte" placeholder="Ou escreva: triste, chuva, saudade, amor, praia…"><button type="submit">Gerar</button></form>
+<p id="qmsg" role="status"></p>
+</section>
+<div class="gh"><h2 id="hg">Escolha uma arte</h2><button class="alt" id="mais" type="button">Gerar outras artes</button></div>
+<div id="gal"></div>
+<div class="gh"><h2>Minhas favoritas</h2></div>
+<p id="fmsg" role="status">Carregando favoritas…</p>
+<div id="favs"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
